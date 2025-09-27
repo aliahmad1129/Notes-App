@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes App</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <button class="theme-btn" onclick="toggle()" aria-label="Toggle Dark Mode">🌗</button>
+
+  <!-- screen 1 -->
+  <section class="add-screen-p" id="add-screen-p">
+    <div class="add-screen" id="add-screen">
+
+      <header class="top-bar">
+        <h1>My Daily Notes 📘</h1>
+        <button class="notes-btn" id="view-notes-btn">📋 View Notes</button>
+      </header>
+
+      <form id="note-form" class="note-form-screen">
+        <label for="title">Title:</label>
+        <input type="text" id="title" placeholder="Title for your notes" required>
+
+        <label for="descp">Description:</label>
+        <textarea id="descp" placeholder="Type your daily notes here" required></textarea>
+
+        <label for="category">Category:</label>
+        <select id="category">
+          <option value="work">Work</option>
+          <option value="study">Study</option>
+          <option value="personal">Personal</option>
+        </select>
+
+        <button type="submit" class="add-btn">➕ Add Note</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- screen 2 -->
+  <section class="view-screen-p" id="view-screen-p">
+
+    <!-- search bar + view notes button  -->
+    <div class="view-screen" id="view-screen">
+      <h1 class="view-screen-h1">My Daily Notes 📘</h1>
+      <!-- search bar -->
+      <div class="search-cont-p">
+        <div class="search-cont">
+          <input id="search-input" type="text" placeholder="search notes by title">
+          <button class="search-btn" id="search-btn">Search</button>
+        </div>
+        <button class="notes-btn" id="add-notes-btn">Add Notes 📝</button>
+      </div>
+    </div>
+
+    <!-- notes cards -->
+    <div class="cards-p" id="cards-p">
+
+      <!-- <div class="card">
+        <div class="categ-bg"></div>
+        <div class="card-details">
+          <h2 class="card-title">Title</h2>
+          <p class="card-descp">Description: hi there this is notes blah blah blah...</p>
+        </div>
+        <button class="close-card-btn">X</button>
+      </div> -->
+
+    </div>
+
+  </section>
+
+  <section class="popup" id="popup"></section>
+</body>
+
+</html>
